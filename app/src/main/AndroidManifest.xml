@@ -39,6 +39,7 @@
 
     <application
         android:name=".app.TermuxApplication"
+        android:persistent="true"
         android:allowBackup="false"
         android:banner="@drawable/banner"
         android:icon="@mipmap/ic_launcher"
