@@ -160,6 +160,10 @@ public final class TermuxService extends Service implements AppShell.AppShellCli
             }
         }
 
+        if (!mWantsToStop) {
+            NextflowBootstrap.schedule(this);
+        }
+
         // If this service really do get killed, there is no point restarting it automatically - let the user do on next
         // start of {@link Term):
         return Service.START_NOT_STICKY;
